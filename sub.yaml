@@ -3,6 +3,17 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
+- name: 香港 香港1|@ripaojiedian
+  server: 103.234.53.85
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6495846c-991c-4e99-a555-da4f06599c4b
+  tls: true
+  servername: www.apple.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  skip-cert-verify: true
 - name: '香港 香港 | HKG #1'
   server: 104.21.192.203
   port: 443
@@ -41,7 +52,7 @@ proxies:
   flow: xtls-rprx-vision
   client-fingerprint: chrome
   skip-cert-verify: true
-- name: 香港 香港1|@ripaojiedian
+- name: 香港 香港1|@ripaojiedian (2)
   server: 191.223.39.67
   port: 443
   udp: true
@@ -99,17 +110,31 @@ proxies:
   servername: www.apple.com
   flow: xtls-rprx-vision
   client-fingerprint: chrome
-- name: 香港 香港3|@ripaojiedian (2)
-  server: 107.149.82.48
-  port: 443
+- name: 香港 香港 | HKG 2
+  server: 23.141.172.229
+  port: 50541
   udp: true
-  type: vless
-  uuid: 9bed887b-155e-4730-b9a3-9cc7528a3c86
-  tls: true
-  servername: www.17173.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
+  type: hysteria2
+  password: ePPsH1bMFD
+  sni: is1-ssl.mzstatic.com
   skip-cert-verify: true
+- name: '香港 香港 | HKG #2 (2)'
+  server: 23.141.172.229
+  port: 50541
+  udp: true
+  type: hysteria2
+  password: ePPsH1bMFD
+  sni: is1-ssl.mzstatic.com
+  skip-cert-verify: true
+- name: 香港 @ConfigV2RayNG
+  server: 152.32.254.68
+  port: 5010
+  udp: true
+  type: hysteria2
+  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
+  sni: nas.aizhzo.com
+  obfs: salamander
+  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
 - name: '香港 香港 | HKG #39'
   server: 119.236.249.180
   port: 443
@@ -382,7 +407,7 @@ proxies:
   password: a18ef18e-293a-11ef-b76e-f23c91cfbbc9
   sni: 515f6e39-tpneo0-u1dafb-1ro8s.hk3.hyhuawei.com
   skip-cert-verify: true
-- name: '香港 香港 | HKG #2 (2)'
+- name: '香港 香港 | HKG #2 (3)'
   server: 119.236.249.180
   port: 443
   udp: true
@@ -398,15 +423,70 @@ proxies:
   password: 5a4c13ae-6673-11ee-a149-f23c9164ca5d
   sni: a51e1808-tpneo0-tpda83-1lkbs.hk3.hyhuawei.com
   skip-cert-verify: true
-- name: 香港 @ConfigV2RayNG
-  server: 152.32.254.68
-  port: 5010
+- name: '香港 香港 | HKG #7 (2)'
+  server: 141.98.41.28
+  port: 443
   udp: true
-  type: hysteria2
-  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
-  sni: nas.aizhzo.com
-  obfs: salamander
-  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
+  type: trojan
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  sni: hkk-2-8hhh.ccc3cosmo.top
+  skip-cert-verify: true
+- name: '香港 香港 | HKG #3 (2)'
+  server: 165.245.181.78
+  port: 443
+  udp: true
+  type: trojan
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  sni: hkk-2-8hhh.ccc3cosmo.top
+  skip-cert-verify: true
+- name: 香港 香港 | HKG 7
+  server: 141.98.41.28
+  port: 443
+  udp: true
+  type: trojan
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  sni: hkk-2-8hhh.ccc3cosmo.top
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /images
+    headers:
+      Host: hkk-2-8hhh.ccc3cosmo.top
+- name: 香港 香港 | HKG 3
+  server: 165.245.181.78
+  port: 443
+  udp: true
+  type: trojan
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  sni: hkk-2-8hhh.ccc3cosmo.top
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /images
+    headers:
+      Host: hkk-2-8hhh.ccc3cosmo.top
+- name: 台湾 台湾5|@ripaojiedian
+  server: sky1.tw.fastline0927.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
+  tls: true
+  servername: www.apple.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  skip-cert-verify: true
+- name: '台湾 台湾 | TWN #1'
+  server: sky1.tw.fastline0927.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
+  tls: true
+  servername: www.apple.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  skip-cert-verify: true
 - name: 台湾 台湾4|@ripaojiedian
   server: 104.192.82.14
   port: 443
@@ -426,7 +506,107 @@ proxies:
   password: 7ad79fc1-d708-45cb-8bfc-a3cbe1400957
   sni: hk.catxstar.com
   skip-cert-verify: true
-- name: '香港 香港 | HKG #4 (3)'
+- name: 台湾 237762 | ⚡️Telegram = t.me/S...
+  server: 69.8.139.88
+  port: 32443
+  udp: true
+  type: hysteria2
+  password: 528960151dfb61782dc3b2181dbf572340df6fd233c2a143
+  sni: tw.cyh777.top
+  obfs: salamander
+  obfs-password: 88cf97ba4f9d4f05f51eda4b551424c7
+- name: 台湾 台湾4|@ripaojiedian (2)
+  server: sky1.tw.fastline0927.com
+  port: 443
+  udp: true
+  type: hysteria2
+  password: YlijfGmWucFyK7CWFSvhzNw9
+  sni: sky1.tw.fastline0927.com
+  skip-cert-verify: true
+- name: '台湾 台湾 | TWN #2'
+  server: zhilegelian444.bpca2026.top
+  port: 443
+  udp: true
+  type: trojan
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  sni: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
+- name: '台湾 台湾 | TWN #1 (2)'
+  server: t2w2t2w2.bpca2026.top
+  port: 443
+  udp: true
+  type: trojan
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  sni: t2w2t2w2.bpca2026.top
+  skip-cert-verify: true
+- name: 台湾 台湾 | TWN 2
+  server: zhilegelian444.bpca2026.top
+  port: 443
+  udp: true
+  type: trojan
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  sni: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /images
+    headers:
+      Host: zhilegelian444.bpca2026.top
+- name: 台湾 台湾 | TWN
+  server: t2w2t2w2.bpca2026.top
+  port: 443
+  udp: true
+  type: trojan
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  sni: t2w2t2w2.bpca2026.top
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /images
+    headers:
+      Host: t2w2t2w2.bpca2026.top
+- name: '日本 [www.v2nodes.com] vless-JP-1... #1'
+  server: 193.111.30.37
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: '香港 香港 | HKG #5 (4)'
+  server: 47.244.120.197
+  port: 44867
+  udp: true
+  type: vmess
+  uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
+  alterId: 0
+  cipher: auto
+  servername: 47.244.120.197
+  network: ws
+  ws-opts:
+    path: /arki
+    headers:
+      Host: 47.244.120.197
+- name: '香港 香港 | HKG #4 (4)'
+  server: 47.244.120.197
+  port: 23026
+  udp: true
+  type: vmess
+  uuid: b9de1bc9-baa7-41ac-86f7-ccd59695cb21
+  alterId: 0
+  cipher: auto
+  servername: 47.244.120.197
+  network: ws
+  ws-opts:
+    path: /arki
+    headers:
+      Host: 47.244.120.197
+- name: '香港 香港 | HKG #3 (3)'
   server: 47.86.90.31
   port: 443
   udp: true
@@ -441,21 +621,43 @@ proxies:
     path: /ws-vmess
     headers:
       Host: bywxdhirqkjj8xaz.v.3dns.vip
-- name: '香港 香港 | HKG #3 (2)'
+- name: '香港 香港 | HKG #1 (4)'
   server: 47.244.120.197
-  port: 44867
+  port: 36703
   udp: true
   type: vmess
-  uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
+  uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
   alterId: 0
   cipher: auto
-  servername: 47.244.120.197
   network: ws
   ws-opts:
     path: /arki
+- name: 日本 日本|@ripaojiedian
+  server: se1.jp.fastline0927.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7858b795-6585-4b85-974b-2130209d16a8
+  tls: true
+  servername: www.hhgaa.cc
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  skip-cert-verify: true
+- name: 日本 [www.v2nodes.com] vless-JP-1...
+  server: www.visa.com.hk
+  port: 443
+  udp: true
+  type: vless
+  uuid: fbef0181-7398-41da-9862-98344df04ad4
+  tls: true
+  servername: jp-osa.862400.xyz
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /announcement
     headers:
-      Host: 47.244.120.197
-- name: '香港 香港 | HKG #2 (3)'
+      Host: jp-osa.862400.xyz
+- name: '香港 香港 | HKG #2 (4)'
   server: 47.244.120.197
   port: 23026
   udp: true
@@ -482,7 +684,7 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: '日本 [www.v2nodes.com] vless-JP-1... #1'
+- name: '日本 [www.v2nodes.com] vless-JP-1... #1 (2)'
   server: jp1.78b6f218-a566-9905-b660-cd30c9ea0e03.2516ef7d.the-best-airport.com
   port: 443
   udp: true
@@ -492,6 +694,105 @@ proxies:
   servername: baidu.com
   flow: xtls-rprx-vision
   client-fingerprint: chrome
+- name: 香港 香港 | HKG (2)
+  server: 47.244.120.197
+  port: 36703
+  udp: true
+  type: vmess
+  uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /arki
+- name: 香港 香港 | HKG (3)
+  server: 47.244.120.197
+  port: 23026
+  udp: true
+  type: vmess
+  uuid: b9de1bc9-baa7-41ac-86f7-ccd59695cb21
+  alterId: 0
+  cipher: auto
+  servername: 47.244.120.197
+  network: ws
+  ws-opts:
+    path: /arki
+    headers:
+      Host: 47.244.120.197
+- name: 日本 日本4|@ripaojiedian
+  server: 172.105.197.24
+  port: 443
+  udp: true
+  type: vless
+  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
+  tls: true
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /wsflow=
+    headers:
+      Host: itunes.apple.com
+- name: 日本 日本2|@ripaojiedian
+  server: 139.162.91.247
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
+  tls: true
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /wsflow=
+    headers:
+      Host: itunes.apple.com
+- name: 日本 日本3|@ripaojiedian
+  server: 139.162.91.182
+  port: 443
+  udp: true
+  type: vless
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  tls: true
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /wsflow=
+    headers:
+      Host: itunes.apple.com
+- name: '香港 香港 | HKG #4 (5)'
+  server: 47.86.90.31
+  port: 443
+  udp: true
+  type: vmess
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  network: ws
+  ws-opts:
+    path: /ws-vmess
+    headers:
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
+- name: '香港 香港 | HKG #3 (4)'
+  server: 47.244.120.197
+  port: 44867
+  udp: true
+  type: vmess
+  uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
+  alterId: 0
+  cipher: auto
+  servername: 47.244.120.197
+  network: ws
+  ws-opts:
+    path: /arki
+    headers:
+      Host: 47.244.120.197
 - name: '日本 日本 | JPN #1'
   server: www.visa.com.hk
   port: 443
@@ -506,6 +807,14 @@ proxies:
     path: /announcement
     headers:
       Host: jp-osa.862400.xyz
+- name: 台湾 台湾 | TWN (2)
+  server: ddrr1.tube-cat.com
+  port: 32896
+  udp: true
+  type: trojan
+  password: d7563108-615c-4338-a7bd-77f359869a4a
+  sni: r.kr2.cat.bilibili.com
+  skip-cert-verify: true
 - name: 日本 日本 | JPN
   server: 104.192.82.14
   port: 443
@@ -519,7 +828,7 @@ proxies:
   reality-opts:
     public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
     short-id: 664f6c2dcbea3b3d
-- name: 香港 香港 | HKG (2)
+- name: 香港 香港 | HKG (4)
   server: 47.244.120.197
   port: 44867
   udp: true
@@ -573,7 +882,7 @@ proxies:
     path: /arki
     headers:
       Host: 47.244.120.197
-- name: 香港 香港 | HKG (3)
+- name: 香港 香港 | HKG (5)
   server: 47.86.90.31
   port: 443
   udp: true
@@ -588,50 +897,6 @@ proxies:
     path: /ws-vmess
     headers:
       Host: bywxdhirqkjj8xaz.v.3dns.vip
-- name: 香港 香港 | HKG (4)
-  server: 47.244.120.197
-  port: 23026
-  udp: true
-  type: vmess
-  uuid: b9de1bc9-baa7-41ac-86f7-ccd59695cb21
-  alterId: 0
-  cipher: auto
-  servername: 47.244.120.197
-  network: ws
-  ws-opts:
-    path: /arki
-    headers:
-      Host: 47.244.120.197
-- name: 日本 日本4|@ripaojiedian
-  server: 172.105.197.24
-  port: 443
-  udp: true
-  type: vless
-  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /wsflow=
-    headers:
-      Host: itunes.apple.com
-- name: 日本 日本2|@ripaojiedian
-  server: 139.162.91.247
-  port: 443
-  udp: true
-  type: vless
-  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /wsflow=
-    headers:
-      Host: itunes.apple.com
 - name: 日本 日本1|@ripaojiedian
   server: 172.81.96.14
   port: 443
@@ -643,7 +908,7 @@ proxies:
   flow: xtls-rprx-vision
   client-fingerprint: chrome
   skip-cert-verify: true
-- name: 日本 日本|@ripaojiedian
+- name: 日本 日本|@ripaojiedian (2)
   server: 107.148.2.17
   port: 443
   udp: true
@@ -654,7 +919,7 @@ proxies:
   flow: xtls-rprx-vision
   client-fingerprint: chrome
   skip-cert-verify: true
-- name: 日本 [www.v2nodes.com] vless-JP-1...
+- name: 日本 [www.v2nodes.com] vless-JP-1... (2)
   server: jp1.78b6f218-a566-9905-b660-cd30c9ea0e03.2516ef7d.the-best-airport.com
   port: 443
   udp: true
@@ -664,7 +929,7 @@ proxies:
   servername: baidu.com
   flow: xtls-rprx-vision
   client-fingerprint: chrome
-- name: '日本 [www.v2nodes.com] vless-JP-1... #1 (2)'
+- name: '日本 [www.v2nodes.com] vless-JP-1... #1 (3)'
   server: 104.18.153.10
   port: 443
   udp: true
@@ -677,33 +942,7 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 日本 日本3|@ripaojiedian
-  server: 139.162.91.182
-  port: 443
-  udp: true
-  type: vless
-  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /wsflow=
-    headers:
-      Host: itunes.apple.com
-- name: 香港 香港 | HKG (5)
-  server: 47.244.120.197
-  port: 36703
-  udp: true
-  type: vmess
-  uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /arki
-- name: '香港 香港 | HKG #6 (3)'
+- name: '香港 香港 | HKG #6 (4)'
   server: 47.244.120.197
   port: 44867
   udp: true
@@ -717,7 +956,7 @@ proxies:
     path: /arki
     headers:
       Host: 47.244.120.197
-- name: '香港 香港 | HKG #3 (3)'
+- name: '香港 香港 | HKG #3 (5)'
   server: maintained-therefore-publications-transport.trycloudflare.com
   port: 443
   udp: true
@@ -732,104 +971,82 @@ proxies:
     path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
     headers:
       Host: maintained-therefore-publications-transport.trycloudflare.com
-- name: 日本 日本 | JPN (2)
-  server: 104.192.82.14
-  port: 443
-  udp: true
-  type: vless
-  uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
-  tls: true
-  servername: www.17173.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
-    short-id: 664f6c2dcbea3b3d
-- name: 日本 日本 | JPN (3)
-  server: jp4.78b6f218-a566-9905-b660-cd30c9ea0e03.f7ef41be.the-best-airport.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: 8c77c9ba-92ee-4869-88b3-ab37a57631ac
-  tls: true
-  servername: baidu.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-- name: 日本 [www.v2nodes.com] vless-JP-1... (2)
-  server: 50.7.159.242
-  port: 443
-  udp: true
-  type: vless
-  uuid: 8840fac2-5361-4cb6-b887-cd1b95092394
-  tls: true
-  servername: jp.reddotcorp.org
-  client-fingerprint: firefox
-- name: 日本 日本 | JPN (4)
-  server: jp3.78b6f218-a566-9905-b660-cd30c9ea0e03.48d6ae8e.the-best-airport.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: 8c77c9ba-92ee-4869-88b3-ab37a57631ac
-  tls: true
-  servername: baidu.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
 - name: 日本 日本1|@ripaojiedian (2)
-  server: 139.162.91.228
+  server: cn2.jp.fastline0927.com
   port: 443
   udp: true
-  type: vless
-  uuid: 911dce8c-a2d7-4267-acb4-1dec7cc360c4
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
+  type: hysteria2
+  password: h_JYIv3UPQtWnndOyzshsUNJ
+  sni: cn2.jp.fastline0927.com
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /wsflow=
-    headers:
-      Host: itunes.apple.com
-- name: 日本 日本|@ripaojiedian (2)
-  server: 172.105.203.15
-  port: 443
-  udp: true
-  type: vless
-  uuid: c8c9b995-b4b9-4915-9c7d-dee94aa733ba
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /wsflow=
-    headers:
-      Host: itunes.apple.com
-- name: 日本 日本2|@ripaojiedian (2)
-  server: 172.104.86.181
-  port: 443
-  udp: true
-  type: vless
-  uuid: 010431f3-04f6-4404-a801-b93bf2e3c2b2
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /wsflow=
-    headers:
-      Host: itunes.apple.com
-- name: '新加坡 新加坡 | SGP #5'
-  server: 47.129.156.138
+- name: '新加坡 新加坡 | SGP #1'
+  server: 13.212.21.192
   port: 443
   udp: true
   type: vless
   uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
   tls: true
-  servername: ero.swireshipping.com
+  servername: buscaro.com
   flow: xtls-rprx-vision
   client-fingerprint: chrome
-- name: '新加坡 [www.v2nodes.com] vless-SG #4'
+- name: '新加坡 新加坡 | SGP #3'
+  server: cdn-genshin-v4-sg.damaoooo.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: bc473a68-a21a-407b-a0d3-35bb204bf26a
+  tls: true
+  servername: cdn-genshin-v4-sg.damaoooo.com
+  client-fingerprint: chrome
+- name: '新加坡 [www.v2nodes.com] vless-SG-7... #1'
+  server: 162.159.152.4
+  port: 443
+  udp: true
+  type: vless
+  uuid: f2a73750-3087-48ff-a763-1348c15dce68
+  tls: true
+  servername: rAyAn-007.mAxImA.DpDnS.OrG
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: rAyAn-007.mAxImA.DpDnS.OrG
+- name: '新加坡 [www.v2nodes.com] vless-SG-1... #3'
+  server: 147.93.173.45
+  port: 10444
+  udp: true
+  type: vless
+  uuid: 75c5f51b-d548-4eab-a26e-aa10fc3dbc7b
+  tls: true
+  servername: video.yandex.ru
+  flow: xtls-rprx-vision
+  client-fingerprint: safari
+- name: '新加坡 [www.v2nodes.com] vless-SG-1... #2'
+  server: 5.34.177.164
+  port: 443
+  udp: true
+  type: vless
+  uuid: ca678d26-5435-4d13-b378-06c4c3b070ff
+  tls: true
+  servername: gateway.icloud.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+- name: 新加坡 [www.v2nodes.com] vless-SG-1...
+  server: cdn.plumstatic.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+  tls: true
+  servername: cdn.plumstatic.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: cdn.plumstatic.com
+- name: '新加坡 [www.v2nodes.com] vless-SG #3'
   server: kozel.cc.cd
   port: 443
   udp: true
@@ -843,7 +1060,7 @@ proxies:
     path: /118.151.222.66=17317
     headers:
       Host: kozel.cc.cd
-- name: 新加坡 [www.v2nodes.com] vless-SG-4...
+- name: '新加坡 [www.v2nodes.com] vless-SG-1... #4'
   server: www.gov.se
   port: 8080
   udp: true
@@ -855,247 +1072,45 @@ proxies:
     path: /
     headers:
       Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
-- name: 新加坡 [www.v2nodes.com] vless-SG-3...
-  server: 104.18.109.147
-  port: 2052
-  udp: true
-  type: vless
-  uuid: c29d39bd-92a4-45db-bb61-56013998617c
-  network: ws
-  ws-opts:
-    path: /Telegram-XV2ry2?ed=2048
-    headers:
-      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
 - name: 新加坡 新加坡 | SGP
-  server: 54.169.113.141
+  server: 175.41.177.22
   port: 443
   udp: true
   type: vless
   uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
   tls: true
-  servername: ero.swireshipping.com
+  servername: mfkq.net
   flow: xtls-rprx-vision
   client-fingerprint: chrome
   reality-opts:
     public-key: x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g
     short-id: 819a87bf1651bf44
 - name: 新加坡 新加坡 | SGP (2)
-  server: 45.32.126.249
+  server: cdn-genshin-v4-sg.damaoooo.com
   port: 443
   udp: true
   type: vless
-  uuid: 96288035-2526-4bc6-83f2-efbe3814d6c3
+  uuid: bc473a68-a21a-407b-a0d3-35bb204bf26a
   tls: true
-  servername: www.microsoft.com
-  flow: xtls-rprx-vision
+  servername: cdn-genshin-v4-sg.damaoooo.com
   client-fingerprint: chrome
-  reality-opts:
-    public-key: 4ZGbaBrIMTMJtJCzU-vyyLPT1nMVXSEadUYdxL6jQUk
-    short-id: aac3e885ab704d81
-- name: 新加坡 [www.v2nodes.com] vless-SG-1... (2)
-  server: 172.104.55.246
-  port: 443
-  udp: true
-  type: vless
-  uuid: 076799f8-d922-4bf1-805d-e758e6eb925f
-  tls: true
-  servername: free.server.darknetlk.com
-  client-fingerprint: chrome
-- name: '新加坡 [www.v2nodes.com] vless-SG #4 (2)'
-  server: 104.16.244.34
-  port: 2053
-  udp: true
-  type: vless
-  uuid: 97514cec-cf70-42b1-9743-3f89122adc8e
-  tls: true
-  servername: cffq.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: cffq.pages.dev
-- name: '新加坡 [www.v2nodes.com] vless-SG #3'
-  server: 172.64.154.211
-  port: 443
-  udp: true
-  type: vless
-  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
-  tls: true
-  servername: freeceshi6.frii.site
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: freeceshi6.frii.site
-- name: 新加坡 [www.v2nodes.com] vless-SG-7...
-  server: kozel.cc.cd
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3b01a777-55e7-49f6-8637-d94ee69607c6
-  tls: true
-  servername: kozel.cc.cd
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /118.151.222.66=17317
-    headers:
-      Host: kozel.cc.cd
-- name: '新加坡 [www.v2nodes.com] vless-SG-2... #1'
-  server: 104.18.109.147
-  port: 2052
-  udp: true
-  type: vless
-  uuid: c29d39bd-92a4-45db-bb61-56013998617c
-  network: ws
-  ws-opts:
-    path: /Telegram-XV2ry2?ed=2048
-    headers:
-      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-- name: 新加坡 新加坡|@ripaojiedian
-  server: 107.149.188.186
-  port: 443
-  udp: true
-  type: vless
-  uuid: 46e9a934-6a89-48c2-9832-38cfc70ea8d9
-  tls: true
-  servername: www.52pk.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  skip-cert-verify: true
-- name: 新加坡 [www.v2nodes.com] vless-SG-8...
-  server: www.visa.com
-  port: 2083
-  udp: true
-  type: vless
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  tls: true
-  servername: v4-77j.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: v4-77j.pages.dev
-- name: 新加坡 [www.v2nodes.com] vless-SG-9...
-  server: 104.26.13.31
-  port: 8080
-  udp: true
-  type: vless
-  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
-  servername: ip.sb
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-- name: '新加坡 [www.v2nodes.com] vless-SG-9... #1'
-  server: www.gov.se
-  port: 8080
-  udp: true
-  type: vless
-  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
-  servername: www.gov.se
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
-- name: 日本 日本 | JPN (5)
-  server: qlql-b.catcat321.com
-  port: 20082
-  udp: true
-  type: trojan
-  password: 086d7ac4-72c9-46e6-bd40-c925715ceb88
-  sni: hk.catxstar.com
-  skip-cert-verify: true
-- name: '新加坡 新加坡 | SGP #3'
-  server: 13.229.96.49
-  port: 443
-  udp: true
-  type: vless
-  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  tls: true
-  servername: agentcard.futureforged.dev
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-- name: '新加坡 新加坡 | SGP #1'
-  server: 47.129.240.255
-  port: 443
-  udp: true
-  type: vless
-  uuid: 74524b29-6955-405c-a8e5-d539a9979dc6
-  tls: true
-  servername: www.shopify.com
-  flow: xtls-rprx-vision
-  client-fingerprint: ios
-- name: 新加坡 SG_1|2.8MB/s
-  server: 172.104.55.246
-  port: 443
-  udp: true
-  type: vless
-  uuid: 076799f8-d922-4bf1-805d-e758e6eb925f
-  tls: true
-  servername: free.server.darknetlk.com
-  client-fingerprint: chrome
-- name: '新加坡 [www.v2nodes.com] vless-SG-1... #4'
-  server: 104.16.148.244
-  port: 443
-  udp: true
-  type: vless
-  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
-  tls: true
-  servername: freeceshi6.frii.site
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: freeceshi6.frii.site
-- name: '新加坡 [www.v2nodes.com] vless-SG-1... #3'
-  server: 104.16.244.34
-  port: 2053
-  udp: true
-  type: vless
-  uuid: 97514cec-cf70-42b1-9743-3f89122adc8e
-  tls: true
-  servername: cffq.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: cffq.pages.dev
-- name: '新加坡 [www.v2nodes.com] vless-SG-1... #2'
-  server: 172.64.154.113
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
-  tls: true
-  servername: freeceshi6.frii.site
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /proxyip=ProxyIP.JP.CMLiussss.net
-    headers:
-      Host: freeceshi6.frii.site
 proxy-groups:
 - name: 节点选择
   type: select
   proxies:
+  - 香港 香港1|@ripaojiedian
   - '香港 香港 | HKG #1'
   - 香港 香港 | HKG
   - 香港 香港3|@ripaojiedian
-  - 香港 香港1|@ripaojiedian
+  - 香港 香港1|@ripaojiedian (2)
   - 香港 [www.v2nodes.com] vless-HK-1...
   - '香港 香港 | HKG #5'
   - '香港 香港 | HKG #4'
   - '香港 香港 | HKG #2'
   - '香港 香港 | HKG #1 (2)'
-  - 香港 香港3|@ripaojiedian (2)
+  - 香港 香港 | HKG 2
+  - '香港 香港 | HKG #2 (2)'
+  - 香港 @ConfigV2RayNG
   - '香港 香港 | HKG #39'
   - '香港 香港 | HKG #38'
   - '香港 香港 | HKG #37'
@@ -1130,77 +1145,81 @@ proxy-groups:
   - '香港 香港 | HKG #5 (2)'
   - '香港 香港 | HKG #4 (2)'
   - '香港 香港 | HKG #3'
-  - '香港 香港 | HKG #2 (2)'
+  - '香港 香港 | HKG #2 (3)'
   - '香港 香港 | HKG #1 (3)'
-  - 香港 @ConfigV2RayNG
+  - '香港 香港 | HKG #7 (2)'
+  - '香港 香港 | HKG #3 (2)'
+  - 香港 香港 | HKG 7
+  - 香港 香港 | HKG 3
+  - 台湾 台湾5|@ripaojiedian
+  - '台湾 台湾 | TWN #1'
   - 台湾 台湾4|@ripaojiedian
   - 中国 CN_45
-  - '香港 香港 | HKG #4 (3)'
-  - '香港 香港 | HKG #3 (2)'
-  - '香港 香港 | HKG #2 (3)'
-  - '日本 [www.v2nodes.com] vless-JP-1... #2'
+  - 台湾 237762 | ⚡️Telegram = t.me/S...
+  - 台湾 台湾4|@ripaojiedian (2)
+  - '台湾 台湾 | TWN #2'
+  - '台湾 台湾 | TWN #1 (2)'
+  - 台湾 台湾 | TWN 2
+  - 台湾 台湾 | TWN
   - '日本 [www.v2nodes.com] vless-JP-1... #1'
-  - '日本 日本 | JPN #1'
-  - 日本 日本 | JPN
+  - '香港 香港 | HKG #5 (4)'
+  - '香港 香港 | HKG #4 (4)'
+  - '香港 香港 | HKG #3 (3)'
+  - '香港 香港 | HKG #1 (4)'
+  - 日本 日本|@ripaojiedian
+  - 日本 [www.v2nodes.com] vless-JP-1...
+  - '香港 香港 | HKG #2 (4)'
+  - '日本 [www.v2nodes.com] vless-JP-1... #2'
+  - '日本 [www.v2nodes.com] vless-JP-1... #1 (2)'
   - 香港 香港 | HKG (2)
+  - 香港 香港 | HKG (3)
+  - 日本 日本4|@ripaojiedian
+  - 日本 日本2|@ripaojiedian
+  - 日本 日本3|@ripaojiedian
+  - '香港 香港 | HKG #4 (5)'
+  - '香港 香港 | HKG #3 (4)'
+  - '日本 日本 | JPN #1'
+  - 台湾 台湾 | TWN (2)
+  - 日本 日本 | JPN
+  - 香港 香港 | HKG (4)
   - '香港 香港 | HKG #23'
   - '香港 香港 | HKG #21'
   - '香港 香港 | HKG #13'
-  - 香港 香港 | HKG (3)
-  - 香港 香港 | HKG (4)
-  - 日本 日本4|@ripaojiedian
-  - 日本 日本2|@ripaojiedian
-  - 日本 日本1|@ripaojiedian
-  - 日本 日本|@ripaojiedian
-  - 日本 [www.v2nodes.com] vless-JP-1...
-  - '日本 [www.v2nodes.com] vless-JP-1... #1 (2)'
-  - 日本 日本3|@ripaojiedian
   - 香港 香港 | HKG (5)
-  - '香港 香港 | HKG #6 (3)'
-  - '香港 香港 | HKG #3 (3)'
-  - 日本 日本 | JPN (2)
-  - 日本 日本 | JPN (3)
-  - 日本 [www.v2nodes.com] vless-JP-1... (2)
-  - 日本 日本 | JPN (4)
-  - 日本 日本1|@ripaojiedian (2)
+  - 日本 日本1|@ripaojiedian
   - 日本 日本|@ripaojiedian (2)
-  - 日本 日本2|@ripaojiedian (2)
-  - '新加坡 新加坡 | SGP #5'
-  - '新加坡 [www.v2nodes.com] vless-SG #4'
-  - 新加坡 [www.v2nodes.com] vless-SG-4...
-  - 新加坡 [www.v2nodes.com] vless-SG-3...
-  - 新加坡 新加坡 | SGP
-  - 新加坡 新加坡 | SGP (2)
-  - 新加坡 [www.v2nodes.com] vless-SG-1... (2)
-  - '新加坡 [www.v2nodes.com] vless-SG #4 (2)'
-  - '新加坡 [www.v2nodes.com] vless-SG #3'
-  - 新加坡 [www.v2nodes.com] vless-SG-7...
-  - '新加坡 [www.v2nodes.com] vless-SG-2... #1'
-  - 新加坡 新加坡|@ripaojiedian
-  - 新加坡 [www.v2nodes.com] vless-SG-8...
-  - 新加坡 [www.v2nodes.com] vless-SG-9...
-  - '新加坡 [www.v2nodes.com] vless-SG-9... #1'
-  - 日本 日本 | JPN (5)
-  - '新加坡 新加坡 | SGP #3'
+  - 日本 [www.v2nodes.com] vless-JP-1... (2)
+  - '日本 [www.v2nodes.com] vless-JP-1... #1 (3)'
+  - '香港 香港 | HKG #6 (4)'
+  - '香港 香港 | HKG #3 (5)'
+  - 日本 日本1|@ripaojiedian (2)
   - '新加坡 新加坡 | SGP #1'
-  - 新加坡 SG_1|2.8MB/s
-  - '新加坡 [www.v2nodes.com] vless-SG-1... #4'
+  - '新加坡 新加坡 | SGP #3'
+  - '新加坡 [www.v2nodes.com] vless-SG-7... #1'
   - '新加坡 [www.v2nodes.com] vless-SG-1... #3'
   - '新加坡 [www.v2nodes.com] vless-SG-1... #2'
+  - 新加坡 [www.v2nodes.com] vless-SG-1...
+  - '新加坡 [www.v2nodes.com] vless-SG #3'
+  - '新加坡 [www.v2nodes.com] vless-SG-1... #4'
+  - 新加坡 新加坡 | SGP
+  - 新加坡 新加坡 | SGP (2)
   - DIRECT
 - name: 自动选择
   type: url-test
   proxies:
+  - 香港 香港1|@ripaojiedian
   - '香港 香港 | HKG #1'
   - 香港 香港 | HKG
   - 香港 香港3|@ripaojiedian
-  - 香港 香港1|@ripaojiedian
+  - 香港 香港1|@ripaojiedian (2)
   - 香港 [www.v2nodes.com] vless-HK-1...
   - '香港 香港 | HKG #5'
   - '香港 香港 | HKG #4'
   - '香港 香港 | HKG #2'
   - '香港 香港 | HKG #1 (2)'
-  - 香港 香港3|@ripaojiedian (2)
+  - 香港 香港 | HKG 2
+  - '香港 香港 | HKG #2 (2)'
+  - 香港 @ConfigV2RayNG
   - '香港 香港 | HKG #39'
   - '香港 香港 | HKG #38'
   - '香港 香港 | HKG #37'
@@ -1235,63 +1254,64 @@ proxy-groups:
   - '香港 香港 | HKG #5 (2)'
   - '香港 香港 | HKG #4 (2)'
   - '香港 香港 | HKG #3'
-  - '香港 香港 | HKG #2 (2)'
+  - '香港 香港 | HKG #2 (3)'
   - '香港 香港 | HKG #1 (3)'
-  - 香港 @ConfigV2RayNG
+  - '香港 香港 | HKG #7 (2)'
+  - '香港 香港 | HKG #3 (2)'
+  - 香港 香港 | HKG 7
+  - 香港 香港 | HKG 3
+  - 台湾 台湾5|@ripaojiedian
+  - '台湾 台湾 | TWN #1'
   - 台湾 台湾4|@ripaojiedian
   - 中国 CN_45
-  - '香港 香港 | HKG #4 (3)'
-  - '香港 香港 | HKG #3 (2)'
-  - '香港 香港 | HKG #2 (3)'
-  - '日本 [www.v2nodes.com] vless-JP-1... #2'
+  - 台湾 237762 | ⚡️Telegram = t.me/S...
+  - 台湾 台湾4|@ripaojiedian (2)
+  - '台湾 台湾 | TWN #2'
+  - '台湾 台湾 | TWN #1 (2)'
+  - 台湾 台湾 | TWN 2
+  - 台湾 台湾 | TWN
   - '日本 [www.v2nodes.com] vless-JP-1... #1'
-  - '日本 日本 | JPN #1'
-  - 日本 日本 | JPN
+  - '香港 香港 | HKG #5 (4)'
+  - '香港 香港 | HKG #4 (4)'
+  - '香港 香港 | HKG #3 (3)'
+  - '香港 香港 | HKG #1 (4)'
+  - 日本 日本|@ripaojiedian
+  - 日本 [www.v2nodes.com] vless-JP-1...
+  - '香港 香港 | HKG #2 (4)'
+  - '日本 [www.v2nodes.com] vless-JP-1... #2'
+  - '日本 [www.v2nodes.com] vless-JP-1... #1 (2)'
   - 香港 香港 | HKG (2)
+  - 香港 香港 | HKG (3)
+  - 日本 日本4|@ripaojiedian
+  - 日本 日本2|@ripaojiedian
+  - 日本 日本3|@ripaojiedian
+  - '香港 香港 | HKG #4 (5)'
+  - '香港 香港 | HKG #3 (4)'
+  - '日本 日本 | JPN #1'
+  - 台湾 台湾 | TWN (2)
+  - 日本 日本 | JPN
+  - 香港 香港 | HKG (4)
   - '香港 香港 | HKG #23'
   - '香港 香港 | HKG #21'
   - '香港 香港 | HKG #13'
-  - 香港 香港 | HKG (3)
-  - 香港 香港 | HKG (4)
-  - 日本 日本4|@ripaojiedian
-  - 日本 日本2|@ripaojiedian
-  - 日本 日本1|@ripaojiedian
-  - 日本 日本|@ripaojiedian
-  - 日本 [www.v2nodes.com] vless-JP-1...
-  - '日本 [www.v2nodes.com] vless-JP-1... #1 (2)'
-  - 日本 日本3|@ripaojiedian
   - 香港 香港 | HKG (5)
-  - '香港 香港 | HKG #6 (3)'
-  - '香港 香港 | HKG #3 (3)'
-  - 日本 日本 | JPN (2)
-  - 日本 日本 | JPN (3)
-  - 日本 [www.v2nodes.com] vless-JP-1... (2)
-  - 日本 日本 | JPN (4)
-  - 日本 日本1|@ripaojiedian (2)
+  - 日本 日本1|@ripaojiedian
   - 日本 日本|@ripaojiedian (2)
-  - 日本 日本2|@ripaojiedian (2)
-  - '新加坡 新加坡 | SGP #5'
-  - '新加坡 [www.v2nodes.com] vless-SG #4'
-  - 新加坡 [www.v2nodes.com] vless-SG-4...
-  - 新加坡 [www.v2nodes.com] vless-SG-3...
-  - 新加坡 新加坡 | SGP
-  - 新加坡 新加坡 | SGP (2)
-  - 新加坡 [www.v2nodes.com] vless-SG-1... (2)
-  - '新加坡 [www.v2nodes.com] vless-SG #4 (2)'
-  - '新加坡 [www.v2nodes.com] vless-SG #3'
-  - 新加坡 [www.v2nodes.com] vless-SG-7...
-  - '新加坡 [www.v2nodes.com] vless-SG-2... #1'
-  - 新加坡 新加坡|@ripaojiedian
-  - 新加坡 [www.v2nodes.com] vless-SG-8...
-  - 新加坡 [www.v2nodes.com] vless-SG-9...
-  - '新加坡 [www.v2nodes.com] vless-SG-9... #1'
-  - 日本 日本 | JPN (5)
-  - '新加坡 新加坡 | SGP #3'
+  - 日本 [www.v2nodes.com] vless-JP-1... (2)
+  - '日本 [www.v2nodes.com] vless-JP-1... #1 (3)'
+  - '香港 香港 | HKG #6 (4)'
+  - '香港 香港 | HKG #3 (5)'
+  - 日本 日本1|@ripaojiedian (2)
   - '新加坡 新加坡 | SGP #1'
-  - 新加坡 SG_1|2.8MB/s
-  - '新加坡 [www.v2nodes.com] vless-SG-1... #4'
+  - '新加坡 新加坡 | SGP #3'
+  - '新加坡 [www.v2nodes.com] vless-SG-7... #1'
   - '新加坡 [www.v2nodes.com] vless-SG-1... #3'
   - '新加坡 [www.v2nodes.com] vless-SG-1... #2'
+  - 新加坡 [www.v2nodes.com] vless-SG-1...
+  - '新加坡 [www.v2nodes.com] vless-SG #3'
+  - '新加坡 [www.v2nodes.com] vless-SG-1... #4'
+  - 新加坡 新加坡 | SGP
+  - 新加坡 新加坡 | SGP (2)
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

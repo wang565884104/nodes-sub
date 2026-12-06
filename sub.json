@@ -13,6 +13,23 @@
   ],
   "outbounds": [
     {
+      "tag": "香港 香港1|@ripaojiedian",
+      "server": "103.234.53.85",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "6495846c-991c-4e99-a555-da4f06599c4b",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "tag": "香港 香港 | HKG #1",
       "server": "104.21.192.203",
       "server_port": 443,
@@ -76,7 +93,7 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "tag": "香港 香港1|@ripaojiedian",
+      "tag": "香港 香港1|@ripaojiedian (2)",
       "server": "191.223.39.67",
       "server_port": 443,
       "type": "vless",
@@ -170,21 +187,46 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "tag": "香港 香港3|@ripaojiedian (2)",
-      "server": "107.149.82.48",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "9bed887b-155e-4730-b9a3-9cc7528a3c86",
+      "tag": "香港 香港 | HKG 2",
+      "server": "23.141.172.229",
+      "server_port": 50541,
+      "type": "hysteria2",
       "tls": {
         "enabled": true,
-        "server_name": "www.17173.com",
+        "server_name": "is1-ssl.mzstatic.com",
         "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
+        "alpn": [
+          "h3"
+        ]
       },
-      "flow": "xtls-rprx-vision"
+      "password": "ePPsH1bMFD"
+    },
+    {
+      "tag": "香港 香港 | HKG #2 (2)",
+      "server": "23.141.172.229",
+      "server_port": 50541,
+      "type": "hysteria2",
+      "tls": {
+        "enabled": true,
+        "server_name": "is1-ssl.mzstatic.com",
+        "insecure": true
+      },
+      "password": "ePPsH1bMFD"
+    },
+    {
+      "tag": "香港 @ConfigV2RayNG",
+      "server": "152.32.254.68",
+      "server_port": 5010,
+      "type": "hysteria2",
+      "tls": {
+        "enabled": true,
+        "server_name": "nas.aizhzo.com"
+      },
+      "password": "eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ",
+      "obfs": {
+        "type": "salamander",
+        "password": "7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9"
+      }
     },
     {
       "tag": "香港 香港 | HKG #39",
@@ -595,7 +637,7 @@
       "password": "a18ef18e-293a-11ef-b76e-f23c91cfbbc9"
     },
     {
-      "tag": "香港 香港 | HKG #2 (2)",
+      "tag": "香港 香港 | HKG #2 (3)",
       "server": "119.236.249.180",
       "server_port": 443,
       "type": "hysteria2",
@@ -619,19 +661,100 @@
       "password": "5a4c13ae-6673-11ee-a149-f23c9164ca5d"
     },
     {
-      "tag": "香港 @ConfigV2RayNG",
-      "server": "152.32.254.68",
-      "server_port": 5010,
-      "type": "hysteria2",
+      "tag": "香港 香港 | HKG #7 (2)",
+      "server": "141.98.41.28",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "918cca0d-641f-4160-b3d2-1e48c15d1dd0",
       "tls": {
         "enabled": true,
-        "server_name": "nas.aizhzo.com"
-      },
-      "password": "eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ",
-      "obfs": {
-        "type": "salamander",
-        "password": "7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9"
+        "server_name": "hkk-2-8hhh.ccc3cosmo.top",
+        "insecure": true
       }
+    },
+    {
+      "tag": "香港 香港 | HKG #3 (2)",
+      "server": "165.245.181.78",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "918cca0d-641f-4160-b3d2-1e48c15d1dd0",
+      "tls": {
+        "enabled": true,
+        "server_name": "hkk-2-8hhh.ccc3cosmo.top",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "香港 香港 | HKG 7",
+      "server": "141.98.41.28",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "918cca0d-641f-4160-b3d2-1e48c15d1dd0",
+      "tls": {
+        "enabled": true,
+        "server_name": "hkk-2-8hhh.ccc3cosmo.top",
+        "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/images",
+        "headers": {
+          "Host": "hkk-2-8hhh.ccc3cosmo.top"
+        }
+      }
+    },
+    {
+      "tag": "香港 香港 | HKG 3",
+      "server": "165.245.181.78",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "918cca0d-641f-4160-b3d2-1e48c15d1dd0",
+      "tls": {
+        "enabled": true,
+        "server_name": "hkk-2-8hhh.ccc3cosmo.top",
+        "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/images",
+        "headers": {
+          "Host": "hkk-2-8hhh.ccc3cosmo.top"
+        }
+      }
+    },
+    {
+      "tag": "台湾 台湾5|@ripaojiedian",
+      "server": "sky1.tw.fastline0927.com",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "tag": "台湾 台湾 | TWN #1",
+      "server": "sky1.tw.fastline0927.com",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "flow": "xtls-rprx-vision"
     },
     {
       "tag": "台湾 台湾4|@ripaojiedian",
@@ -663,7 +786,146 @@
       }
     },
     {
-      "tag": "香港 香港 | HKG #4 (3)",
+      "tag": "台湾 237762 | ⚡️Telegram = t.me/S...",
+      "server": "69.8.139.88",
+      "server_port": 32443,
+      "type": "hysteria2",
+      "tls": {
+        "enabled": true,
+        "server_name": "tw.cyh777.top"
+      },
+      "password": "528960151dfb61782dc3b2181dbf572340df6fd233c2a143",
+      "obfs": {
+        "type": "salamander",
+        "password": "88cf97ba4f9d4f05f51eda4b551424c7"
+      }
+    },
+    {
+      "tag": "台湾 台湾4|@ripaojiedian (2)",
+      "server": "sky1.tw.fastline0927.com",
+      "server_port": 443,
+      "type": "hysteria2",
+      "tls": {
+        "enabled": true,
+        "server_name": "sky1.tw.fastline0927.com",
+        "insecure": true
+      },
+      "password": "YlijfGmWucFyK7CWFSvhzNw9"
+    },
+    {
+      "tag": "台湾 台湾 | TWN #2",
+      "server": "zhilegelian444.bpca2026.top",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "918cca0d-641f-4160-b3d2-1e48c15d1dd0",
+      "tls": {
+        "enabled": true,
+        "server_name": "zhilegelian444.bpca2026.top",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "台湾 台湾 | TWN #1 (2)",
+      "server": "t2w2t2w2.bpca2026.top",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "918cca0d-641f-4160-b3d2-1e48c15d1dd0",
+      "tls": {
+        "enabled": true,
+        "server_name": "t2w2t2w2.bpca2026.top",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "台湾 台湾 | TWN 2",
+      "server": "zhilegelian444.bpca2026.top",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "918cca0d-641f-4160-b3d2-1e48c15d1dd0",
+      "tls": {
+        "enabled": true,
+        "server_name": "zhilegelian444.bpca2026.top",
+        "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/images",
+        "headers": {
+          "Host": "zhilegelian444.bpca2026.top"
+        }
+      }
+    },
+    {
+      "tag": "台湾 台湾 | TWN",
+      "server": "t2w2t2w2.bpca2026.top",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "918cca0d-641f-4160-b3d2-1e48c15d1dd0",
+      "tls": {
+        "enabled": true,
+        "server_name": "t2w2t2w2.bpca2026.top",
+        "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/images",
+        "headers": {
+          "Host": "t2w2t2w2.bpca2026.top"
+        }
+      }
+    },
+    {
+      "tag": "日本 [www.v2nodes.com] vless-JP-1... #1",
+      "server": "193.111.30.37",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp3.yohototo.top"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/tyxyws",
+        "headers": {
+          "Host": "jp3.yohototo.top"
+        }
+      }
+    },
+    {
+      "tag": "香港 香港 | HKG #5 (4)",
+      "server": "47.244.120.197",
+      "server_port": 44867,
+      "type": "vmess",
+      "uuid": "845e6b08-2919-4290-ade0-5dc7dcea59ca",
+      "alter_id": 0,
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/arki",
+        "headers": {
+          "Host": "47.244.120.197"
+        }
+      }
+    },
+    {
+      "tag": "香港 香港 | HKG #4 (4)",
+      "server": "47.244.120.197",
+      "server_port": 23026,
+      "type": "vmess",
+      "uuid": "b9de1bc9-baa7-41ac-86f7-ccd59695cb21",
+      "alter_id": 0,
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/arki",
+        "headers": {
+          "Host": "47.244.120.197"
+        }
+      }
+    },
+    {
+      "tag": "香港 香港 | HKG #3 (3)",
       "server": "47.86.90.31",
       "server_port": 443,
       "type": "vmess",
@@ -683,23 +945,59 @@
       }
     },
     {
-      "tag": "香港 香港 | HKG #3 (2)",
+      "tag": "香港 香港 | HKG #1 (4)",
       "server": "47.244.120.197",
-      "server_port": 44867,
+      "server_port": 36703,
       "type": "vmess",
-      "uuid": "845e6b08-2919-4290-ade0-5dc7dcea59ca",
+      "uuid": "45b83519-9c4f-4052-a11b-02e017b636d4",
       "alter_id": 0,
       "security": "auto",
       "transport": {
         "type": "ws",
-        "path": "/arki",
+        "path": "/arki"
+      }
+    },
+    {
+      "tag": "日本 日本|@ripaojiedian",
+      "server": "se1.jp.fastline0927.com",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "7858b795-6585-4b85-974b-2130209d16a8",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.hhgaa.cc",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "tag": "日本 [www.v2nodes.com] vless-JP-1...",
+      "server": "www.visa.com.hk",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "fbef0181-7398-41da-9862-98344df04ad4",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp-osa.862400.xyz",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/announcement",
         "headers": {
-          "Host": "47.244.120.197"
+          "Host": "jp-osa.862400.xyz"
         }
       }
     },
     {
-      "tag": "香港 香港 | HKG #2 (3)",
+      "tag": "香港 香港 | HKG #2 (4)",
       "server": "47.244.120.197",
       "server_port": 23026,
       "type": "vmess",
@@ -733,7 +1031,7 @@
       }
     },
     {
-      "tag": "日本 [www.v2nodes.com] vless-JP-1... #1",
+      "tag": "日本 [www.v2nodes.com] vless-JP-1... #1 (2)",
       "server": "jp1.78b6f218-a566-9905-b660-cd30c9ea0e03.2516ef7d.the-best-airport.com",
       "server_port": 443,
       "type": "vless",
@@ -747,6 +1045,140 @@
         }
       },
       "flow": "xtls-rprx-vision"
+    },
+    {
+      "tag": "香港 香港 | HKG (2)",
+      "server": "47.244.120.197",
+      "server_port": 36703,
+      "type": "vmess",
+      "uuid": "45b83519-9c4f-4052-a11b-02e017b636d4",
+      "alter_id": 0,
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/arki"
+      }
+    },
+    {
+      "tag": "香港 香港 | HKG (3)",
+      "server": "47.244.120.197",
+      "server_port": 23026,
+      "type": "vmess",
+      "uuid": "b9de1bc9-baa7-41ac-86f7-ccd59695cb21",
+      "alter_id": 0,
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/arki",
+        "headers": {
+          "Host": "47.244.120.197"
+        }
+      }
+    },
+    {
+      "tag": "日本 日本4|@ripaojiedian",
+      "server": "172.105.197.24",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "81f4e114-5a60-41b5-9038-8d742380c84f",
+      "tls": {
+        "enabled": true,
+        "server_name": "itunes.apple.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/wsflow=",
+        "headers": {
+          "Host": "itunes.apple.com"
+        }
+      }
+    },
+    {
+      "tag": "日本 日本2|@ripaojiedian",
+      "server": "139.162.91.247",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "8cfdacf8-e781-42f0-9872-8d1d22469de5",
+      "tls": {
+        "enabled": true,
+        "server_name": "itunes.apple.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/wsflow=",
+        "headers": {
+          "Host": "itunes.apple.com"
+        }
+      }
+    },
+    {
+      "tag": "日本 日本3|@ripaojiedian",
+      "server": "139.162.91.182",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "b4ec7f6b-b41e-4018-9f76-19204e138db9",
+      "tls": {
+        "enabled": true,
+        "server_name": "itunes.apple.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/wsflow=",
+        "headers": {
+          "Host": "itunes.apple.com"
+        }
+      }
+    },
+    {
+      "tag": "香港 香港 | HKG #4 (5)",
+      "server": "47.86.90.31",
+      "server_port": 443,
+      "type": "vmess",
+      "uuid": "234a8041-2b4d-44a3-a8d8-523cbfd58dc4",
+      "alter_id": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "bywxdhirqkjj8xaz.v.3dns.vip"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws-vmess",
+        "headers": {
+          "Host": "bywxdhirqkjj8xaz.v.3dns.vip"
+        }
+      }
+    },
+    {
+      "tag": "香港 香港 | HKG #3 (4)",
+      "server": "47.244.120.197",
+      "server_port": 44867,
+      "type": "vmess",
+      "uuid": "845e6b08-2919-4290-ade0-5dc7dcea59ca",
+      "alter_id": 0,
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/arki",
+        "headers": {
+          "Host": "47.244.120.197"
+        }
+      }
     },
     {
       "tag": "日本 日本 | JPN #1",
@@ -771,6 +1203,18 @@
       }
     },
     {
+      "tag": "台湾 台湾 | TWN (2)",
+      "server": "ddrr1.tube-cat.com",
+      "server_port": 32896,
+      "type": "trojan",
+      "password": "d7563108-615c-4338-a7bd-77f359869a4a",
+      "tls": {
+        "enabled": true,
+        "server_name": "r.kr2.cat.bilibili.com",
+        "insecure": true
+      }
+    },
+    {
       "tag": "日本 日本 | JPN",
       "server": "104.192.82.14",
       "server_port": 443,
@@ -792,7 +1236,7 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "tag": "香港 香港 | HKG (2)",
+      "tag": "香港 香港 | HKG (4)",
       "server": "47.244.120.197",
       "server_port": 44867,
       "type": "vmess",
@@ -857,7 +1301,7 @@
       }
     },
     {
-      "tag": "香港 香港 | HKG (3)",
+      "tag": "香港 香港 | HKG (5)",
       "server": "47.86.90.31",
       "server_port": 443,
       "type": "vmess",
@@ -873,68 +1317,6 @@
         "path": "/ws-vmess",
         "headers": {
           "Host": "bywxdhirqkjj8xaz.v.3dns.vip"
-        }
-      }
-    },
-    {
-      "tag": "香港 香港 | HKG (4)",
-      "server": "47.244.120.197",
-      "server_port": 23026,
-      "type": "vmess",
-      "uuid": "b9de1bc9-baa7-41ac-86f7-ccd59695cb21",
-      "alter_id": 0,
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/arki",
-        "headers": {
-          "Host": "47.244.120.197"
-        }
-      }
-    },
-    {
-      "tag": "日本 日本4|@ripaojiedian",
-      "server": "172.105.197.24",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "81f4e114-5a60-41b5-9038-8d742380c84f",
-      "tls": {
-        "enabled": true,
-        "server_name": "itunes.apple.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/wsflow=",
-        "headers": {
-          "Host": "itunes.apple.com"
-        }
-      }
-    },
-    {
-      "tag": "日本 日本2|@ripaojiedian",
-      "server": "139.162.91.247",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "8cfdacf8-e781-42f0-9872-8d1d22469de5",
-      "tls": {
-        "enabled": true,
-        "server_name": "itunes.apple.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/wsflow=",
-        "headers": {
-          "Host": "itunes.apple.com"
         }
       }
     },
@@ -956,7 +1338,7 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "tag": "日本 日本|@ripaojiedian",
+      "tag": "日本 日本|@ripaojiedian (2)",
       "server": "107.148.2.17",
       "server_port": 443,
       "type": "vless",
@@ -973,7 +1355,7 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "tag": "日本 [www.v2nodes.com] vless-JP-1...",
+      "tag": "日本 [www.v2nodes.com] vless-JP-1... (2)",
       "server": "jp1.78b6f218-a566-9905-b660-cd30c9ea0e03.2516ef7d.the-best-airport.com",
       "server_port": 443,
       "type": "vless",
@@ -989,7 +1371,7 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "tag": "日本 [www.v2nodes.com] vless-JP-1... #1 (2)",
+      "tag": "日本 [www.v2nodes.com] vless-JP-1... #1 (3)",
       "server": "104.18.153.10",
       "server_port": 443,
       "type": "vless",
@@ -1007,43 +1389,7 @@
       }
     },
     {
-      "tag": "日本 日本3|@ripaojiedian",
-      "server": "139.162.91.182",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "b4ec7f6b-b41e-4018-9f76-19204e138db9",
-      "tls": {
-        "enabled": true,
-        "server_name": "itunes.apple.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/wsflow=",
-        "headers": {
-          "Host": "itunes.apple.com"
-        }
-      }
-    },
-    {
-      "tag": "香港 香港 | HKG (5)",
-      "server": "47.244.120.197",
-      "server_port": 36703,
-      "type": "vmess",
-      "uuid": "45b83519-9c4f-4052-a11b-02e017b636d4",
-      "alter_id": 0,
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/arki"
-      }
-    },
-    {
-      "tag": "香港 香港 | HKG #6 (3)",
+      "tag": "香港 香港 | HKG #6 (4)",
       "server": "47.244.120.197",
       "server_port": 44867,
       "type": "vmess",
@@ -1059,7 +1405,7 @@
       }
     },
     {
-      "tag": "香港 香港 | HKG #3 (3)",
+      "tag": "香港 香港 | HKG #3 (5)",
       "server": "maintained-therefore-publications-transport.trycloudflare.com",
       "server_port": 443,
       "type": "vmess",
@@ -1079,151 +1425,26 @@
       }
     },
     {
-      "tag": "日本 日本 | JPN (2)",
-      "server": "104.192.82.14",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "2ff1811e-b948-43c4-8f43-2f0f004ced75",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.17173.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M",
-          "short_id": "664f6c2dcbea3b3d"
-        }
-      },
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "tag": "日本 日本 | JPN (3)",
-      "server": "jp4.78b6f218-a566-9905-b660-cd30c9ea0e03.f7ef41be.the-best-airport.com",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "8c77c9ba-92ee-4869-88b3-ab37a57631ac",
-      "tls": {
-        "enabled": true,
-        "server_name": "baidu.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "tag": "日本 [www.v2nodes.com] vless-JP-1... (2)",
-      "server": "50.7.159.242",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "8840fac2-5361-4cb6-b887-cd1b95092394",
-      "tls": {
-        "enabled": true,
-        "server_name": "jp.reddotcorp.org",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "日本 日本 | JPN (4)",
-      "server": "jp3.78b6f218-a566-9905-b660-cd30c9ea0e03.48d6ae8e.the-best-airport.com",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "8c77c9ba-92ee-4869-88b3-ab37a57631ac",
-      "tls": {
-        "enabled": true,
-        "server_name": "baidu.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "flow": "xtls-rprx-vision"
-    },
-    {
       "tag": "日本 日本1|@ripaojiedian (2)",
-      "server": "139.162.91.228",
+      "server": "cn2.jp.fastline0927.com",
       "server_port": 443,
-      "type": "vless",
-      "uuid": "911dce8c-a2d7-4267-acb4-1dec7cc360c4",
+      "type": "hysteria2",
       "tls": {
         "enabled": true,
-        "server_name": "itunes.apple.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
+        "server_name": "cn2.jp.fastline0927.com",
+        "insecure": true
       },
-      "transport": {
-        "type": "ws",
-        "path": "/wsflow=",
-        "headers": {
-          "Host": "itunes.apple.com"
-        }
-      }
+      "password": "h_JYIv3UPQtWnndOyzshsUNJ"
     },
     {
-      "tag": "日本 日本|@ripaojiedian (2)",
-      "server": "172.105.203.15",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "c8c9b995-b4b9-4915-9c7d-dee94aa733ba",
-      "tls": {
-        "enabled": true,
-        "server_name": "itunes.apple.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/wsflow=",
-        "headers": {
-          "Host": "itunes.apple.com"
-        }
-      }
-    },
-    {
-      "tag": "日本 日本2|@ripaojiedian (2)",
-      "server": "172.104.86.181",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "010431f3-04f6-4404-a801-b93bf2e3c2b2",
-      "tls": {
-        "enabled": true,
-        "server_name": "itunes.apple.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/wsflow=",
-        "headers": {
-          "Host": "itunes.apple.com"
-        }
-      }
-    },
-    {
-      "tag": "新加坡 新加坡 | SGP #5",
-      "server": "47.129.156.138",
+      "tag": "新加坡 新加坡 | SGP #1",
+      "server": "13.212.21.192",
       "server_port": 443,
       "type": "vless",
       "uuid": "7e68e32f-8015-4f37-9082-70e8b0b58043",
       "tls": {
         "enabled": true,
-        "server_name": "ero.swireshipping.com",
+        "server_name": "buscaro.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -1232,7 +1453,101 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "tag": "新加坡 [www.v2nodes.com] vless-SG #4",
+      "tag": "新加坡 新加坡 | SGP #3",
+      "server": "cdn-genshin-v4-sg.damaoooo.com",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "bc473a68-a21a-407b-a0d3-35bb204bf26a",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn-genshin-v4-sg.damaoooo.com",
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "新加坡 [www.v2nodes.com] vless-SG-7... #1",
+      "server": "162.159.152.4",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "f2a73750-3087-48ff-a763-1348c15dce68",
+      "tls": {
+        "enabled": true,
+        "server_name": "rAyAn-007.mAxImA.DpDnS.OrG",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "rAyAn-007.mAxImA.DpDnS.OrG"
+        }
+      }
+    },
+    {
+      "tag": "新加坡 [www.v2nodes.com] vless-SG-1... #3",
+      "server": "147.93.173.45",
+      "server_port": 10444,
+      "type": "vless",
+      "uuid": "75c5f51b-d548-4eab-a26e-aa10fc3dbc7b",
+      "tls": {
+        "enabled": true,
+        "server_name": "video.yandex.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "tag": "新加坡 [www.v2nodes.com] vless-SG-1... #2",
+      "server": "5.34.177.164",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "ca678d26-5435-4d13-b378-06c4c3b070ff",
+      "tls": {
+        "enabled": true,
+        "server_name": "gateway.icloud.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "tag": "新加坡 [www.v2nodes.com] vless-SG-1...",
+      "server": "cdn.plumstatic.com",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "c9c0a897-3a9a-461d-9185-50654ed88180",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn.plumstatic.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws",
+        "headers": {
+          "Host": "cdn.plumstatic.com"
+        }
+      }
+    },
+    {
+      "tag": "新加坡 [www.v2nodes.com] vless-SG #3",
       "server": "kozel.cc.cd",
       "server_port": 443,
       "type": "vless",
@@ -1254,7 +1569,7 @@
       }
     },
     {
-      "tag": "新加坡 [www.v2nodes.com] vless-SG-4...",
+      "tag": "新加坡 [www.v2nodes.com] vless-SG-1... #4",
       "server": "www.gov.se",
       "server_port": 8080,
       "type": "vless",
@@ -1271,31 +1586,14 @@
       }
     },
     {
-      "tag": "新加坡 [www.v2nodes.com] vless-SG-3...",
-      "server": "104.18.109.147",
-      "server_port": 2052,
-      "type": "vless",
-      "uuid": "c29d39bd-92a4-45db-bb61-56013998617c",
-      "tls": {
-        "enabled": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/Telegram-XV2ry2?ed=2048",
-        "headers": {
-          "Host": "www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com"
-        }
-      }
-    },
-    {
       "tag": "新加坡 新加坡 | SGP",
-      "server": "54.169.113.141",
+      "server": "175.41.177.22",
       "server_port": 443,
       "type": "vless",
       "uuid": "7e68e32f-8015-4f37-9082-70e8b0b58043",
       "tls": {
         "enabled": true,
-        "server_name": "ero.swireshipping.com",
+        "server_name": "mfkq.net",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -1310,324 +1608,19 @@
     },
     {
       "tag": "新加坡 新加坡 | SGP (2)",
-      "server": "45.32.126.249",
+      "server": "cdn-genshin-v4-sg.damaoooo.com",
       "server_port": 443,
       "type": "vless",
-      "uuid": "96288035-2526-4bc6-83f2-efbe3814d6c3",
+      "uuid": "bc473a68-a21a-407b-a0d3-35bb204bf26a",
       "tls": {
         "enabled": true,
-        "server_name": "www.microsoft.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "4ZGbaBrIMTMJtJCzU-vyyLPT1nMVXSEadUYdxL6jQUk",
-          "short_id": "aac3e885ab704d81"
-        }
-      },
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "tag": "新加坡 [www.v2nodes.com] vless-SG-1... (2)",
-      "server": "172.104.55.246",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "076799f8-d922-4bf1-805d-e758e6eb925f",
-      "tls": {
-        "enabled": true,
-        "server_name": "free.server.darknetlk.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "新加坡 [www.v2nodes.com] vless-SG #4 (2)",
-      "server": "104.16.244.34",
-      "server_port": 2053,
-      "type": "vless",
-      "uuid": "97514cec-cf70-42b1-9743-3f89122adc8e",
-      "tls": {
-        "enabled": true,
-        "server_name": "cffq.pages.dev",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/?ed=2560",
-        "headers": {
-          "Host": "cffq.pages.dev"
-        }
-      }
-    },
-    {
-      "tag": "新加坡 [www.v2nodes.com] vless-SG #3",
-      "server": "172.64.154.211",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227",
-      "tls": {
-        "enabled": true,
-        "server_name": "freeceshi6.frii.site",
+        "server_name": "cdn-genshin-v4-sg.damaoooo.com",
         "alpn": [
-          "http/1.1"
+          "h2"
         ],
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
-        "headers": {
-          "Host": "freeceshi6.frii.site"
-        }
-      }
-    },
-    {
-      "tag": "新加坡 [www.v2nodes.com] vless-SG-7...",
-      "server": "kozel.cc.cd",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "3b01a777-55e7-49f6-8637-d94ee69607c6",
-      "tls": {
-        "enabled": true,
-        "server_name": "kozel.cc.cd",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/118.151.222.66=17317",
-        "headers": {
-          "Host": "kozel.cc.cd"
-        }
-      }
-    },
-    {
-      "tag": "新加坡 [www.v2nodes.com] vless-SG-2... #1",
-      "server": "104.18.109.147",
-      "server_port": 2052,
-      "type": "vless",
-      "uuid": "c29d39bd-92a4-45db-bb61-56013998617c",
-      "tls": {
-        "enabled": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/Telegram-XV2ry2?ed=2048",
-        "headers": {
-          "Host": "www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com"
-        }
-      }
-    },
-    {
-      "tag": "新加坡 新加坡|@ripaojiedian",
-      "server": "107.149.188.186",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "46e9a934-6a89-48c2-9832-38cfc70ea8d9",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.52pk.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "tag": "新加坡 [www.v2nodes.com] vless-SG-8...",
-      "server": "www.visa.com",
-      "server_port": 2083,
-      "type": "vless",
-      "uuid": "bf14dc50-e9f2-49fd-8642-620446edeafb",
-      "tls": {
-        "enabled": true,
-        "server_name": "v4-77j.pages.dev",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "v4-77j.pages.dev"
-        }
-      }
-    },
-    {
-      "tag": "新加坡 [www.v2nodes.com] vless-SG-9...",
-      "server": "104.26.13.31",
-      "server_port": 8080,
-      "type": "vless",
-      "uuid": "3e06b1db-2efb-446e-ba2d-68850dfd2f9d",
-      "tls": {
-        "enabled": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "bdfba-cool-tree-b580.v8fz4kbv.workers.dev"
-        }
-      }
-    },
-    {
-      "tag": "新加坡 [www.v2nodes.com] vless-SG-9... #1",
-      "server": "www.gov.se",
-      "server_port": 8080,
-      "type": "vless",
-      "uuid": "989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf",
-      "tls": {
-        "enabled": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "sdf23g-billowing-moon-348e.mzm468gc.workers.dev"
-        }
-      }
-    },
-    {
-      "tag": "日本 日本 | JPN (5)",
-      "server": "qlql-b.catcat321.com",
-      "server_port": 20082,
-      "type": "trojan",
-      "password": "086d7ac4-72c9-46e6-bd40-c925715ceb88",
-      "tls": {
-        "enabled": true,
-        "server_name": "hk.catxstar.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "新加坡 新加坡 | SGP #3",
-      "server": "13.229.96.49",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "7e68e32f-8015-4f37-9082-70e8b0b58043",
-      "tls": {
-        "enabled": true,
-        "server_name": "agentcard.futureforged.dev",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "tag": "新加坡 新加坡 | SGP #1",
-      "server": "47.129.240.255",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "74524b29-6955-405c-a8e5-d539a9979dc6",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.shopify.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      },
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "tag": "新加坡 SG_1|2.8MB/s",
-      "server": "172.104.55.246",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "076799f8-d922-4bf1-805d-e758e6eb925f",
-      "tls": {
-        "enabled": true,
-        "server_name": "free.server.darknetlk.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "新加坡 [www.v2nodes.com] vless-SG-1... #4",
-      "server": "104.16.148.244",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227",
-      "tls": {
-        "enabled": true,
-        "server_name": "freeceshi6.frii.site",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
-        "headers": {
-          "Host": "freeceshi6.frii.site"
-        }
-      }
-    },
-    {
-      "tag": "新加坡 [www.v2nodes.com] vless-SG-1... #3",
-      "server": "104.16.244.34",
-      "server_port": 2053,
-      "type": "vless",
-      "uuid": "97514cec-cf70-42b1-9743-3f89122adc8e",
-      "tls": {
-        "enabled": true,
-        "server_name": "cffq.pages.dev",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/?ed=2560",
-        "headers": {
-          "Host": "cffq.pages.dev"
-        }
-      }
-    },
-    {
-      "tag": "新加坡 [www.v2nodes.com] vless-SG-1... #2",
-      "server": "172.64.154.113",
-      "server_port": 8443,
-      "type": "vless",
-      "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227",
-      "tls": {
-        "enabled": true,
-        "server_name": "freeceshi6.frii.site",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/proxyip=ProxyIP.JP.CMLiussss.net",
-        "headers": {
-          "Host": "freeceshi6.frii.site"
         }
       }
     },
@@ -1635,16 +1628,19 @@
       "type": "selector",
       "tag": "节点选择",
       "outbounds": [
+        "香港 香港1|@ripaojiedian",
         "香港 香港 | HKG #1",
         "香港 香港 | HKG",
         "香港 香港3|@ripaojiedian",
-        "香港 香港1|@ripaojiedian",
+        "香港 香港1|@ripaojiedian (2)",
         "香港 [www.v2nodes.com] vless-HK-1...",
         "香港 香港 | HKG #5",
         "香港 香港 | HKG #4",
         "香港 香港 | HKG #2",
         "香港 香港 | HKG #1 (2)",
-        "香港 香港3|@ripaojiedian (2)",
+        "香港 香港 | HKG 2",
+        "香港 香港 | HKG #2 (2)",
+        "香港 @ConfigV2RayNG",
         "香港 香港 | HKG #39",
         "香港 香港 | HKG #38",
         "香港 香港 | HKG #37",
@@ -1679,66 +1675,67 @@
         "香港 香港 | HKG #5 (2)",
         "香港 香港 | HKG #4 (2)",
         "香港 香港 | HKG #3",
-        "香港 香港 | HKG #2 (2)",
+        "香港 香港 | HKG #2 (3)",
         "香港 香港 | HKG #1 (3)",
-        "香港 @ConfigV2RayNG",
+        "香港 香港 | HKG #7 (2)",
+        "香港 香港 | HKG #3 (2)",
+        "香港 香港 | HKG 7",
+        "香港 香港 | HKG 3",
+        "台湾 台湾5|@ripaojiedian",
+        "台湾 台湾 | TWN #1",
         "台湾 台湾4|@ripaojiedian",
         "中国 CN_45",
-        "香港 香港 | HKG #4 (3)",
-        "香港 香港 | HKG #3 (2)",
-        "香港 香港 | HKG #2 (3)",
-        "日本 [www.v2nodes.com] vless-JP-1... #2",
+        "台湾 237762 | ⚡️Telegram = t.me/S...",
+        "台湾 台湾4|@ripaojiedian (2)",
+        "台湾 台湾 | TWN #2",
+        "台湾 台湾 | TWN #1 (2)",
+        "台湾 台湾 | TWN 2",
+        "台湾 台湾 | TWN",
         "日本 [www.v2nodes.com] vless-JP-1... #1",
-        "日本 日本 | JPN #1",
-        "日本 日本 | JPN",
+        "香港 香港 | HKG #5 (4)",
+        "香港 香港 | HKG #4 (4)",
+        "香港 香港 | HKG #3 (3)",
+        "香港 香港 | HKG #1 (4)",
+        "日本 日本|@ripaojiedian",
+        "日本 [www.v2nodes.com] vless-JP-1...",
+        "香港 香港 | HKG #2 (4)",
+        "日本 [www.v2nodes.com] vless-JP-1... #2",
+        "日本 [www.v2nodes.com] vless-JP-1... #1 (2)",
         "香港 香港 | HKG (2)",
+        "香港 香港 | HKG (3)",
+        "日本 日本4|@ripaojiedian",
+        "日本 日本2|@ripaojiedian",
+        "日本 日本3|@ripaojiedian",
+        "香港 香港 | HKG #4 (5)",
+        "香港 香港 | HKG #3 (4)",
+        "日本 日本 | JPN #1",
+        "台湾 台湾 | TWN (2)",
+        "日本 日本 | JPN",
+        "香港 香港 | HKG (4)",
         "香港 香港 | HKG #23",
         "香港 香港 | HKG #21",
         "香港 香港 | HKG #13",
-        "香港 香港 | HKG (3)",
-        "香港 香港 | HKG (4)",
-        "日本 日本4|@ripaojiedian",
-        "日本 日本2|@ripaojiedian",
-        "日本 日本1|@ripaojiedian",
-        "日本 日本|@ripaojiedian",
-        "日本 [www.v2nodes.com] vless-JP-1...",
-        "日本 [www.v2nodes.com] vless-JP-1... #1 (2)",
-        "日本 日本3|@ripaojiedian",
         "香港 香港 | HKG (5)",
-        "香港 香港 | HKG #6 (3)",
-        "香港 香港 | HKG #3 (3)",
-        "日本 日本 | JPN (2)",
-        "日本 日本 | JPN (3)",
-        "日本 [www.v2nodes.com] vless-JP-1... (2)",
-        "日本 日本 | JPN (4)",
-        "日本 日本1|@ripaojiedian (2)",
+        "日本 日本1|@ripaojiedian",
         "日本 日本|@ripaojiedian (2)",
-        "日本 日本2|@ripaojiedian (2)",
-        "新加坡 新加坡 | SGP #5",
-        "新加坡 [www.v2nodes.com] vless-SG #4",
-        "新加坡 [www.v2nodes.com] vless-SG-4...",
-        "新加坡 [www.v2nodes.com] vless-SG-3...",
-        "新加坡 新加坡 | SGP",
-        "新加坡 新加坡 | SGP (2)",
-        "新加坡 [www.v2nodes.com] vless-SG-1... (2)",
-        "新加坡 [www.v2nodes.com] vless-SG #4 (2)",
-        "新加坡 [www.v2nodes.com] vless-SG #3",
-        "新加坡 [www.v2nodes.com] vless-SG-7...",
-        "新加坡 [www.v2nodes.com] vless-SG-2... #1",
-        "新加坡 新加坡|@ripaojiedian",
-        "新加坡 [www.v2nodes.com] vless-SG-8...",
-        "新加坡 [www.v2nodes.com] vless-SG-9...",
-        "新加坡 [www.v2nodes.com] vless-SG-9... #1",
-        "日本 日本 | JPN (5)",
-        "新加坡 新加坡 | SGP #3",
+        "日本 [www.v2nodes.com] vless-JP-1... (2)",
+        "日本 [www.v2nodes.com] vless-JP-1... #1 (3)",
+        "香港 香港 | HKG #6 (4)",
+        "香港 香港 | HKG #3 (5)",
+        "日本 日本1|@ripaojiedian (2)",
         "新加坡 新加坡 | SGP #1",
-        "新加坡 SG_1|2.8MB/s",
-        "新加坡 [www.v2nodes.com] vless-SG-1... #4",
+        "新加坡 新加坡 | SGP #3",
+        "新加坡 [www.v2nodes.com] vless-SG-7... #1",
         "新加坡 [www.v2nodes.com] vless-SG-1... #3",
         "新加坡 [www.v2nodes.com] vless-SG-1... #2",
+        "新加坡 [www.v2nodes.com] vless-SG-1...",
+        "新加坡 [www.v2nodes.com] vless-SG #3",
+        "新加坡 [www.v2nodes.com] vless-SG-1... #4",
+        "新加坡 新加坡 | SGP",
+        "新加坡 新加坡 | SGP (2)",
         "direct"
       ],
-      "default": "香港 香港 | HKG #1"
+      "default": "香港 香港1|@ripaojiedian"
     },
     {
       "type": "direct",
